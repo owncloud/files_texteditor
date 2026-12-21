@@ -8,7 +8,7 @@ OC.L10N.register(
     "Cannot convert the encoding to UTF-8." : "Kan inte konvertera kodningen till UTF-8.",
     "Cannot read the file." : "Kan inte läsa av fil.",
     "Invalid file path supplied." : "Felaktig sökväg till fil angiven.",
-    "The file is locked." : "Denna filen är låst.",
+    "The file is locked." : "Filen är låst.",
     "An internal server error occurred." : "Ett server-fel har inträffat.",
     "Cannot save file as it is locked by %s." : "Kan inte spara filen eftersom den är låst av %s.",
     "Cannot save file as it has been modified since opening" : "Kan inte spara filen eftersom den har ändrats sedan den öppnats.",
