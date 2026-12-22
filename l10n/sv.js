@@ -6,7 +6,7 @@ OC.L10N.register(
     "This file is too big to be opened. Please download the file instead." : "Denna fil är för stor för att öppnas. Var god ladda ner filen istället.",
     "Cannot read the file. Not enough permissions" : "Kan inte läsa filen. Otillräckliga behörigheter",
     "Cannot convert the encoding to UTF-8." : "Kan inte konvertera kodningen till UTF-8.",
-    "Cannot read the file." : "Kan inte läsa av fil.",
+    "Cannot read the file." : "Det går inte att läsa filen.",
     "Invalid file path supplied." : "Felaktig sökväg till fil angiven.",
     "The file is locked." : "Filen är låst.",
     "An internal server error occurred." : "Ett server-fel har inträffat.",
