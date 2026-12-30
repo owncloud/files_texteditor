@@ -20,7 +20,7 @@ OC.L10N.register(
     "%s via Text Editor" : "%s via textredigeraren",
     "saving..." : "sparar...",
     "saved!" : "sparad!",
-    "failed!" : "misslyckades.",
+    "failed!" : "misslyckades!",
     "Saved" : "Sparad",
     "There was a problem saving your changes. Click to resume editing." : "Det uppstod ett fel när vi försökte spara dina ändringar. Klicka för att fortsätta redigera.",
     "Editor has not been closed. Changes might be lost and file will remain locked for editing" : "Redigeraren har inte stängts. Ändringar kan gå förlorade och filen förblir låst för redigering",
